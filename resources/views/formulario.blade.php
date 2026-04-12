@@ -4,7 +4,6 @@
 <head>
     <title>Registro de Usuario</title>
 
-```
 <style>
     body {
         font-family: Arial, sans-serif;
@@ -89,12 +88,10 @@
         box-shadow: 0px 0px 12px #38bdf8;
     }
 </style>
-```
 
 </head>
 <body>
 
-```
 <div class="container">
     <h1>Formulario</h1>
 
@@ -108,7 +105,6 @@
         <button type="submit">Enviar</button>
     </form>
 </div>
-```
 
 </body>
 </html>
