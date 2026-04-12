@@ -1,85 +1,105 @@
 <!DOCTYPE html>
+
 <html>
 <head>
     <title>Registro de Usuario</title>
 
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #200100, #E5A342);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1e2a38, #3e5c76);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
 
-        .container {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            width: 320px;
-            text-align: center;
-            box-shadow: 0px 10px 25px rgba(254,206,121,0.5),
-                        0px 0px 10px #D89987;
-                        
-            transition: 0.3s;
-            border: 2px solid #824846;
-        }
-        .container:hover {
-    transform: scale(1.03);
-}
-        h1 {
-            margin-bottom: 20px;
-            color: #B14A37;
-        }
+    .container {
+        background: #f1f1f1;
+        padding: 30px;
+        border-radius: 15px;
+        width: 320px;
+        text-align: center;
 
-        input {
-            width: 90%;
-            padding: 10px;
-            margin: 10px 0;
-            border-radius: 8px;
-            border: 1px solid #8C0901;
-            outline: none;
-        }
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.3),
+                    0px 0px 15px #8baea8;
 
-        input:focus {
-            border-color: #D38C54;
-            box-shadow: 0px 0px 5px #D89987;
-        }
+        border: 2px solid #4f6d7a;
 
-        button {
-            background: #D9D2C0;
-            color: white;
-            border: none;
-            padding: 10px;
-            width: 100%;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 16px;
-        }
+        animation: aparecer 0.8s ease;
+        transition: 0.3s;
+    }
 
-        button:hover {
-            box-shadow: 0px 0px 10px #D89987;
-            background: #570102;
+    @keyframes aparecer {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
         }
-    </style>
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 15px 35px rgba(0,0,0,0.4),
+                    0px 0px 20px #8baea8;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: #2f3e46;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: 1px solid #4f6d7a;
+        outline: none;
+    }
+
+    input:focus {
+        border-color: #8baea8;
+        box-shadow: 0px 0px 8px #8baea8;
+    }
+
+    button {
+        background: #4f6d7a;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 100%;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #8baea8;
+        box-shadow: 0px 0px 10px #8baea8;
+    }
+</style>
 
 </head>
 <body>
 
-    <div class="container">
-        <h1>Formulario</h1>
+<div class="container">
+    <h1>Formulario</h1>
 
-        <form method="POST" action="/procesar">
-            @csrf
+    <form method="POST" action="/procesar">
+        @csrf
 
-            <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
 
-            <input type="number" name="edad" placeholder="Tu edad" required>
+        <input type="number" name="edad" placeholder="Tu edad" required>
 
-            <button type="submit">Enviar</button>
-        </form>
-    </div>
+        <button type="submit">Enviar</button>
+    </form>
+</div>
 
 </body>
 </html>
