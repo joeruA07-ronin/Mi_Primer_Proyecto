@@ -8,50 +8,48 @@
 <style>
     body {
         font-family: Arial, sans-serif;
-        background: linear-gradient(135deg, #1e2a38, #3e5c76);
+        background: linear-gradient(135deg, #0f172a, #1e293b);
         display: flex;
         justify-content: center;
         align-items: center;
         height: 100vh;
+        color: white;
     }
 
     .container {
-        background: #f1f1f1;
+        background: rgba(255, 255, 255, 0.08);
         padding: 30px;
         border-radius: 15px;
         width: 320px;
         text-align: center;
 
-        box-shadow: 0px 10px 25px rgba(0,0,0,0.3),
-                    0px 0px 15px #8baea8;
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255,255,255,0.2);
 
-        border: 2px solid #4f6d7a;
+        box-shadow: 0px 8px 30px rgba(0,0,0,0.5);
 
-        animation: aparecer 0.8s ease;
+        animation: fadeIn 0.8s ease;
         transition: box-shadow 0.3s;
     }
 
-    @keyframes aparecer {
+    @keyframes fadeIn {
         from {
             opacity: 0;
-            transform: translateY(15px);
+            filter: blur(10px);
         }
         to {
             opacity: 1;
-            transform: translateY(0);
+            filter: blur(0);
         }
     }
 
-    /* SIN rebote */
     .container:hover {
-        box-shadow: 0px 15px 35px rgba(0,0,0,0.4),
-                    0px 0px 20px #8baea8;
+        box-shadow: 0px 10px 40px rgba(0,0,0,0.7);
     }
 
     h1 {
         margin-bottom: 20px;
-        color: #2f3e46;
-        text-shadow: 0px 0px 8px #8baea8;
+        color: #e2e8f0;
     }
 
     input {
@@ -59,32 +57,36 @@
         padding: 10px;
         margin: 10px 0;
         border-radius: 8px;
-        border: 1px solid #4f6d7a;
+        border: none;
         outline: none;
+
+        background: rgba(255,255,255,0.1);
+        color: white;
+    }
+
+    input::placeholder {
+        color: #cbd5f5;
     }
 
     input:focus {
-        border-color: #8baea8;
-        box-shadow: 0px 0px 8px #8baea8;
+        box-shadow: 0px 0px 8px #38bdf8;
     }
 
     button {
-        background: #4f6d7a;
+        background: rgba(56, 189, 248, 0.2);
         color: white;
-        border: 1px solid #2f3e46;
+        border: 1px solid #38bdf8;
         padding: 10px;
         width: 100%;
         border-radius: 8px;
         cursor: pointer;
         font-size: 16px;
 
-        box-shadow: 0px 0px 10px #8baea8;
         transition: box-shadow 0.3s;
     }
 
-    /* SIN cambio de color */
     button:hover {
-        box-shadow: 0px 0px 18px #8baea8;
+        box-shadow: 0px 0px 12px #38bdf8;
     }
 </style>
 ```
