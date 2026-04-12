@@ -4,6 +4,7 @@
 <head>
     <title>Registro de Usuario</title>
 
+```
 <style>
     body {
         font-family: Arial, sans-serif;
@@ -27,13 +28,13 @@
         border: 2px solid #4f6d7a;
 
         animation: aparecer 0.8s ease;
-        transition: 0.3s;
+        transition: box-shadow 0.3s;
     }
 
     @keyframes aparecer {
         from {
             opacity: 0;
-            transform: translateY(30px);
+            transform: translateY(15px);
         }
         to {
             opacity: 1;
@@ -41,8 +42,8 @@
         }
     }
 
+    /* SIN rebote */
     .container:hover {
-        transform: translateY(-5px);
         box-shadow: 0px 15px 35px rgba(0,0,0,0.4),
                     0px 0px 20px #8baea8;
     }
@@ -50,6 +51,7 @@
     h1 {
         margin-bottom: 20px;
         color: #2f3e46;
+        text-shadow: 0px 0px 8px #8baea8;
     }
 
     input {
@@ -69,24 +71,28 @@
     button {
         background: #4f6d7a;
         color: white;
-        border: none;
+        border: 1px solid #2f3e46;
         padding: 10px;
         width: 100%;
         border-radius: 8px;
         cursor: pointer;
         font-size: 16px;
-        transition: 0.3s;
+
+        box-shadow: 0px 0px 10px #8baea8;
+        transition: box-shadow 0.3s;
     }
 
+    /* SIN cambio de color */
     button:hover {
-        background: #8baea8;
-        box-shadow: 0px 0px 10px #8baea8;
+        box-shadow: 0px 0px 18px #8baea8;
     }
 </style>
+```
 
 </head>
 <body>
 
+```
 <div class="container">
     <h1>Formulario</h1>
 
@@ -100,6 +106,7 @@
         <button type="submit">Enviar</button>
     </form>
 </div>
+```
 
 </body>
 </html>
